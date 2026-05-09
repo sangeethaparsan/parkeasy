@@ -1,0 +1,318 @@
+/* ---- Page layout ---- */
+.page {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background-color: #e8f0eb;
+}
+
+/* ---- Header ---- */
+.header {
+  background-color: #1a3c34;
+  padding: 28px 20px 32px;
+}
+
+.headerInner {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.logoText {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+.tagline {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.75);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* ---- Main / card ---- */
+.main {
+  flex: 1;
+  padding: 24px 16px 40px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px 24px;
+  max-width: 480px;
+  margin: 0 auto;
+  box-shadow: 0 2px 12px rgba(26, 60, 52, 0.08);
+}
+
+/* ---- Field groups ---- */
+.fieldGroup {
+  margin-bottom: 28px;
+  border: none;
+  padding: 0;
+  min-width: 0;
+}
+
+.label {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a3c34;
+  margin-bottom: 10px;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+/* ---- Search input ---- */
+.searchWrapper {
+  position: relative;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  flex-shrink: 0;
+}
+
+.input {
+  width: 100%;
+  height: 52px;
+  padding: 0 16px 0 44px;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  color: #1a3c34;
+  background: #f5f9f6;
+  border: 1.5px solid #c4d9c9;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.input::placeholder {
+  color: #8aab92;
+}
+
+.input:focus {
+  border-color: #1a3c34;
+  box-shadow: 0 0 0 3px rgba(26, 60, 52, 0.12);
+}
+
+/* ---- Trip purpose pills ---- */
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pill {
+  min-height: 48px;
+  padding: 0 18px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #1a3c34;
+  background: #f5f9f6;
+  border: 1.5px solid #c4d9c9;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+  white-space: nowrap;
+}
+
+.pill:hover {
+  background: #daeede;
+  border-color: #6b8f71;
+}
+
+.pillActive {
+  background: #1a3c34;
+  border-color: #1a3c34;
+  color: #ffffff;
+}
+
+.pillActive:hover {
+  background: #265246;
+  border-color: #265246;
+}
+
+/* ---- ADA toggle ---- */
+.toggleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: #f5f9f6;
+  border: 1.5px solid #c4d9c9;
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.toggleInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.toggleInfo .label {
+  margin-bottom: 0;
+  text-transform: none;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+}
+
+.toggleHint {
+  font-size: 0.8rem;
+  color: #6b8f71;
+}
+
+.toggle {
+  flex-shrink: 0;
+  width: 52px;
+  height: 30px;
+  background: #c4d9c9;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s;
+  padding: 0;
+}
+
+.toggleOn {
+  background: #1a3c34;
+}
+
+.toggleThumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+  transition: transform 0.2s;
+}
+
+.toggleOn .toggleThumb {
+  transform: translateX(22px);
+}
+
+/* ---- Error ---- */
+.error {
+  font-size: 0.875rem;
+  color: #b94040;
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  background: #fdf0f0;
+  border-radius: 8px;
+  border: 1px solid #e9b8b8;
+}
+
+/* ---- CTA button ---- */
+.cta {
+  width: 100%;
+  height: 56px;
+  background: #1a3c34;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  letter-spacing: 0.01em;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.cta:hover {
+  background: #265246;
+}
+
+.cta:active {
+  transform: scale(0.98);
+}
+
+.cta:focus-visible {
+  outline: 3px solid #6b8f71;
+  outline-offset: 3px;
+}
+
+/* ---- Loading skeleton ---- */
+.skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 4px 0;
+}
+
+.skeletonHeader {
+  height: 22px;
+  width: 55%;
+  background: linear-gradient(90deg, #e8f0eb 25%, #d4e6d9 50%, #e8f0eb 75%);
+  background-size: 200% 100%;
+  border-radius: 6px;
+  animation: shimmer 1.4s infinite;
+}
+
+.skeletonRow {
+  width: 100%;
+  height: 16px;
+  background: linear-gradient(90deg, #e8f0eb 25%, #d4e6d9 50%, #e8f0eb 75%);
+  background-size: 200% 100%;
+  border-radius: 6px;
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.skeletonSrText {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---- Utilities ---- */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---- Responsive tweaks ---- */
+@media (min-width: 520px) {
+  .header {
+    padding: 36px 32px 40px;
+  }
+
+  .main {
+    padding: 32px 24px 48px;
+  }
+
+  .card {
+    padding: 36px 32px;
+  }
+}
